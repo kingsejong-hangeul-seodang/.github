@@ -80,5 +80,3 @@ Each repository's README explains how to run it locally. The [server README](htt
 | 이승원 (Lee Seungwon) | Frontend | Manuscript grid and pen input, result, answer-comparison, and stroke-order screens, Figma design tokens, server integration |
 | 권혁윤 (Kwon Hyeokyun) | Correction engine | Character recognition with Gemini second read, spacing alignment, result summary, feedback and speech-bubble generation, engine API, report draft |
 | 유정진 (Yoo Jeongjin) | Correction engine · Data | Reference stroke dataset (extraction, composition, editor), stroke order, direction, and balance judgment, engine experiments, presentation draft |
-
-Advisor: Prof. 윤승현
